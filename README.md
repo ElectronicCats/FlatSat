@@ -21,7 +21,7 @@ Flatsat is designed to help you learn and prototype radio systems safely and leg
 
 
 ## What You Can Do With Flatsat
-- **Hands-on Learning:** Use Flatsat as the hardware companion to the [**PwnSat**](https://pwnsat.org/) course, with structured lessons on binary exploitation, secure communication, reverse engineering, and space protocols.
+- **Hands-on Learning:** Use Flatsat as the hardware companion to the [**PwnSat**](https://pwnsat.io/) course, with structured lessons on binary exploitation, secure communication, reverse engineering, and space protocols.
 - **Hack Real Vulnerabilities:**  Explore and exploit firmware designed to simulate real-world satellite systems and vulnerabilities. It’s a safe playground for learning and discovery.
 - **Join the Mission CTF:**  Participate in space-themed capture-the-flag challenges that simulate real satellite operation scenarios.
 - **Prototype Your Payloads:**  Use the onboard components to develop and test your own payload logic, radio communication, or telemetry systems before launching bigger projects.
@@ -29,9 +29,9 @@ Flatsat is designed to help you learn and prototype radio systems safely and leg
 > [!IMPORTANT]
 > **This project was created for educational purposes, to teach and learn aerospace cybersecurity. Neither PWNSAT nor Electronic Cats are responsible for how the knowledge, code, or tools hosted in the official repository are used. Use only against hardware, firmware, or signal sources you own or are explicitly authorized to test.**
 > 
-> Flatsat uses ISM (Industrial, Scientific, and Medical) band frequencies for all RF communication,  typically 433 MHz or 915 MHz, depending on your region. These frequencies are internationally reserved for unlicensed, experimental, and educational use.
+> Flatsat is a real radio transmitter. By default it works around 916-918 MHz, inside the 902-928 MHz ISM band used in the United States and other countries of the Americas. This band is not available for unlicensed use everywhere, and the power and duty-cycle limits change by country. The board can transmit telemetry on its own while it runs, even when you control it over USB.
 >
-> This ensures that Flatsat does not interfere with any production space systems, licensed satellites, or critical ground infrastructure.
+> Check your local radio rules before you power it on or change its frequency. If your country does not allow these frequencies, use it only inside a shielded enclosure.
 
 ## Hardware Infrastructure
 
@@ -68,7 +68,7 @@ All deep technical documentation, source analysis, and setup guides have been ce
 
 ## How to contribute <img src="https://electroniccats.com/wp-content/uploads/2018/01/fav.png" height="35"><img src="https://raw.githubusercontent.com/gist/ManulMax/2d20af60d709805c55fd784ca7cba4b9/raw/bcfeac7604f674ace63623106eb8bb8471d844a6/github.gif" height="30">
 
-[pwnsat.org](https://pwnsat.org/) and [flatsat.org](https://flatsat.org/)
+[pwnsat.io](https://pwnsat.io/) and [flatsat.org](https://flatsat.org/)
 Contributions are welcome!
 
 Please read the document [**Contribution manual**](https://github.com/ElectronicCats/electroniccats-cla/blob/main/electroniccats-contribution-manual.md) which will show you how to contribute your changes to the project.
