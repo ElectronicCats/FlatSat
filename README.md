@@ -50,7 +50,10 @@ The infrastructure is designed for **FlatSat** testing, where hardware component
 
 The firmware splits tasks across two cores, the system ensures that high-speed data links do not interfere with time-critical radio operations.
 
-The firmware is located in a different repository: https://github.com/ElectronicCats/flatsat-ground-station
+There are two firmware options:
+
+- **PwnSat firmware**, in this repository: [`Firmware/`](Firmware/) for one board, and [`Firmware-ISL/`](Firmware-ISL/) to link boards with an inter-satellite radio. The matching exercises are in [`Attacks/`](Attacks/).
+- **FlatSat Ground Station firmware**, for the Electronic Cats ground station and CTF. Download it from the [flatsat-ground-station releases](https://github.com/ElectronicCats/flatsat-ground-station/releases).
 
 The core of the communication system is the [**CCSDS Space Packet Protocol**](https://ccsds.org/Pubs/133x0b2e2.pdf). This allows the spacecraft to route data using **Application Process Identifiers (APIDs)**, enabling modular subsystem addressing.
 
@@ -85,7 +88,7 @@ Electronic Cats invests time and resources providing this open source design, pl
 
 Designed by Electronic Cats and PWNSAT.
 
-Hardware released under an CERN Open Hardware Licence v1.2. See the LICENSE_HARDWARE file for more information.
+Hardware released under an CERN Open Hardware Licence v1.2. See the LICENSE_HARDWARE file for more information. Firmware and attack scripts are released under GPL-2.0-or-later — see LICENSE_FIRMWARE and Attacks/LICENSE.
 
 Electronic Cats and PWNSAT is a registered trademark, please do not use if you sell these PCBs.
 
